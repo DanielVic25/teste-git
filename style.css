@@ -1,0 +1,32 @@
+body{
+    background-color: #f106f1;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+h1{
+    color: #fff;
+    text-align: center;
+}
+
+.parag1{
+    text-align: center;
+    color: #fff;
+    font-size: 18px;
+}
+
+.parag2{
+    text-align: center;
+    color: #fff;
+    font-size: 16px;
+}
+
+#botao{
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    margin: 20px auto; 
+}
