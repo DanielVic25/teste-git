@@ -1,25 +1,22 @@
-# Relatório de Laboratório: Git e GitHub
+# Laboratório de Git e GitHub - IESB
 
-## Evidências Obrigatórias
-
-### 1. Git Status (Antes e Depois)
-**Antes do commit:**
+### 1. Git Status (Antes)
 ![Status Antes](./prints/git%20status-%20Antes.png)
 
-**Depois do git add:**
+### 2. Git Status (Depois)
 ![Status Depois](./prints/git%20status-Depois.png)
 
-### 2. Git Log --oneline
-![Histórico de Commits](./prints/git%20log%20--oneline.png)
+### 3. Git Log
+![Log](./prints/git%20log%20--oneline.png)
 
-### 3. Criação da Branch (git branch)
-![Branch Criada](./prints/branch%20criada.PNG)
+### 4. Branch Criada
+![Branch](./prints/branch%20criada.PNG)
 
-### 4. Pull Request no GitHub
-![Pull Request](./prints/Pull_Request_no_GitHub.png)
+### 5. Pull Request no GitHub
+![PR](./prints/Pull_Request_no_GitHub.png)
 
-### 5. Conflito Aparecendo (Merge Conflict)
+### 6. Conflito Aparecendo
 ![Conflito](./prints/Merge%20conflict%20in%20README.md.PNG)
 
-### 6. Conflito Resolvido
-![Resolução de Conflito](./prints/Resolver%20Conflito%20da%20Merge.png)
+### 7. Conflito Resolvido
+![Resolvido](./prints/Resolver%20Conflito%20da%20Merge.png)
